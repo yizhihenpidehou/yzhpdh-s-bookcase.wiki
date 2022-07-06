@@ -9,3 +9,7 @@ Munmun De Choudhury, Emre Kiciman, Mark Dredze, Glen Coppersmith, and Mrinal Kum
 # About Covid-19
 Salah Ghamizi, Renaud Rwemalika, Maxime Cordy, Lisa Veiber, Tegawendé F. Bissyandé, Mike Papadakis, Jacques Klein, and Yves Le Traon. 2020. Data-driven Simulation and Optimization for Covid-19 Exit Strategies. In Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD '20). Association for Computing Machinery, New York, NY, USA, 3434–3442 ([PDF](https://doi.org/10.1145/3394486.3412863))
 
+# About Security
+Emily Tseng, Rosanna Bellini, Nora McDonald, Matan Danos, Rachel Greenstadt, Damon McCoy, Nicola Dell, and Thomas Ristenpart. 2020. The tools and tactics used in intimate partner surveillance: an analysis of online infidelity forums. Proceedings of the 29th USENIX Conference on Security Symposium. USENIX Association, USA, Article 107, 1893–1909.([PDF](https://dl.acm.org/doi/pdf/10.5555/3489212.3489319))
+
+
