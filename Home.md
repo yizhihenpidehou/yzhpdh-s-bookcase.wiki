@@ -12,4 +12,6 @@ Salah Ghamizi, Renaud Rwemalika, Maxime Cordy, Lisa Veiber, Tegawendé F. Bissya
 # About Security
 Emily Tseng, Rosanna Bellini, Nora McDonald, Matan Danos, Rachel Greenstadt, Damon McCoy, Nicola Dell, and Thomas Ristenpart. 2020. The tools and tactics used in intimate partner surveillance: an analysis of online infidelity forums. Proceedings of the 29th USENIX Conference on Security Symposium. USENIX Association, USA, Article 107, 1893–1909.([PDF](https://dl.acm.org/doi/pdf/10.5555/3489212.3489319))
 
+# About Keywords Extractor
+Campos R, Mangaravite V, Pasquali A, et al. Yake! collection-independent automatic keyword extractor[C]//European Conference on Information Retrieval. Springer, Cham, 2018: 806-810.([PDF](https://repositorio.inesctec.pt/server/api/core/bitstreams/ef121a01-a0a6-4be8-945d-3324a58fc944/content))
 
