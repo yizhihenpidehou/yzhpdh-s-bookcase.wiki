@@ -15,3 +15,5 @@ Emily Tseng, Rosanna Bellini, Nora McDonald, Matan Danos, Rachel Greenstadt, Dam
 # About Keywords Extractor
 Campos R, Mangaravite V, Pasquali A, et al. Yake! collection-independent automatic keyword extractor[C]//European Conference on Information Retrieval. Springer, Cham, 2018: 806-810.([PDF](https://repositorio.inesctec.pt/server/api/core/bitstreams/ef121a01-a0a6-4be8-945d-3324a58fc944/content))
 
+# About Attack/Defense
+Carlini N. Poisoning the Unlabeled Dataset of {Semi-Supervised} Learning[C]//30th USENIX Security Symposium (USENIX Security 21). 2021: 1577-1592.([PDF](https://www.usenix.org/system/files/sec21-carlini-poisoning.pdf))
