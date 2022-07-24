@@ -12,11 +12,18 @@ Salah Ghamizi, Renaud Rwemalika, Maxime Cordy, Lisa Veiber, Tegawendé F. Bissya
 # About Security
 Emily Tseng, Rosanna Bellini, Nora McDonald, Matan Danos, Rachel Greenstadt, Damon McCoy, Nicola Dell, and Thomas Ristenpart. 2020. The tools and tactics used in intimate partner surveillance: an analysis of online infidelity forums. Proceedings of the 29th USENIX Conference on Security Symposium. USENIX Association, USA, Article 107, 1893–1909.([PDF](https://dl.acm.org/doi/pdf/10.5555/3489212.3489319))
 
+Carlini, Nicholas. "Poisoning the Unlabeled Dataset of {Semi-Supervised} Learning." 30th USENIX Security Symposium (USENIX Security 21). 2021.([PDF](https://www.usenix.org/system/files/sec21-carlini-poisoning.pdf))
+
 # About Keywords Extractor
 Campos R, Mangaravite V, Pasquali A, et al. Yake! collection-independent automatic keyword extractor[C]//European Conference on Information Retrieval. Springer, Cham, 2018: 806-810.([PDF](https://repositorio.inesctec.pt/server/api/core/bitstreams/ef121a01-a0a6-4be8-945d-3324a58fc944/content))
 
 # About Attack/Defense
 Carlini N. Poisoning the Unlabeled Dataset of {Semi-Supervised} Learning[C]//30th USENIX Security Symposium (USENIX Security 21). 2021: 1577-1592.([PDF](https://www.usenix.org/system/files/sec21-carlini-poisoning.pdf))
+Li, Huaxin, et al. "Privacy leakage via de-anonymization and aggregation in heterogeneous social networks." IEEE Transactions on Dependable and Secure Computing 17.2 (2017): 350-362.([PDF](https://cz5waila03cyo0tux1owpyofgoryrooa.oss-cn-beijing.aliyuncs.com/58/7B/60/587B6012C70D73F678D42AF59CA92F08.pdf))
 
 # About Graph Neural Network
 Ying, Rex, et al. "Graph convolutional neural networks for web-scale recommender systems." Proceedings of the 24th ACM SIGKDD international conference on knowledge discovery & data mining. 2018.([PDF](https://arxiv.org/pdf/1806.01973.pdf?source=post_page---------------------------))
+
+#About Recommendation
+Yuan, Quan, et al. "Time-aware point-of-interest recommendation." Proceedings of the 36th international ACM SIGIR conference on Research and development in information retrieval. 2013.([PDF](https://www.cse.cuhk.edu.hk/irwin.king.new/_media/presentations/sigir13time-aware_point-of-interest_recommendation.pdf))
+
