@@ -17,3 +17,6 @@ Campos R, Mangaravite V, Pasquali A, et al. Yake! collection-independent automat
 
 # About Attack/Defense
 Carlini N. Poisoning the Unlabeled Dataset of {Semi-Supervised} Learning[C]//30th USENIX Security Symposium (USENIX Security 21). 2021: 1577-1592.([PDF](https://www.usenix.org/system/files/sec21-carlini-poisoning.pdf))
+
+# About Graph Neural Network
+Ying, Rex, et al. "Graph convolutional neural networks for web-scale recommender systems." Proceedings of the 24th ACM SIGKDD international conference on knowledge discovery & data mining. 2018.([PDF](https://arxiv.org/pdf/1806.01973.pdf?source=post_page---------------------------))
