@@ -39,3 +39,22 @@ Yuan, Quan, et al. "Time-aware point-of-interest recommendation." Proceedings of
 
 #About Citation Network
 Gomez, Charles J., Andrew C. Herman, and Paolo Parigi. "Leading countries in global science increasingly receive more citations than other countries doing similar research." Nature Human Behaviour (2022): 1-11.([PDF](https://www.nature.com/articles/s41562-022-01351-5))
+
+#About Mobile 
+Lai, Zeqi, et al. "Furion: Engineering high-quality immersive virtual reality on today's mobile devices." Proceedings of the 23rd Annual International Conference on Mobile Computing and Networking. 2017.([PDF](https://dl.acm.org/doi/pdf/10.1145/3117811.3117815))
+
+Tan, Sheng, Jie Yang, and Yingying Chen. "Enabling fine-grained finger gesture recognition on commodity wifi devices." IEEE Transactions on Mobile Computing (2020).([PDF](https://par.nsf.gov/servlets/purl/10291093))
+
+Sivanathan, Arunan, et al. "Classifying IoT devices in smart environments using network traffic characteristics." IEEE Transactions on Mobile Computing 18.8 (2018): 1745-1759.([PDF](https://par.nsf.gov/servlets/purl/10291093))
+
+#About Cross
+Kong, Xiangnan, Jiawei Zhang, and Philip S. Yu. "Inferring anchor links across multiple heterogeneous social networks." Proceedings of the 22nd ACM international conference on Information & Knowledge Management. 2013.([PDF](http://web.cs.wpi.edu/~xkong/publications/papers/cikm13.pdf))
+
+Zhang, Yutao, et al. "Cosnet: Connecting heterogeneous social networks with local and global consistency." Proceedings of the 21th ACM SIGKDD international conference on knowledge discovery and data mining. 2015.([PDF](http://kimiyoung.github.io/papers/zhang-kdd-2015.pdf))
+
+Wang, Xiang, et al. "Item silk road: Recommending items from information domains to social users." Proceedings of the 40th International ACM SIGIR conference on Research and Development in Information Retrieval. 2017.([PDF](https://arxiv.org/pdf/1706.03205.pdf%C2%A0))
+
+Shu, Kai, et al. "User identity linkage across online social networks: A review." Acm Sigkdd Explorations Newsletter 18.2 (2017): 5-17.
+([PDF](http://www.cs.iit.edu/~kshu/files/kdd_exp_kai.pdf))
+
+Chen, Wei, et al. "Exploiting spatio-temporal user behaviors for user linkage." Proceedings of the 2017 ACM on Conference on Information and Knowledge Management. 2017.([PDF](https://drive.google.com/file/d/1bjM2d0uHdOa0az7TNqg7SvcDv2sQKF-V/view))
