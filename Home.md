@@ -34,20 +34,20 @@ Tang, Xianfeng, et al. "Knowing your fate: Friendship, action and temporal expla
 # About Graph Neural Network
 Ying, Rex, et al. "Graph convolutional neural networks for web-scale recommender systems." Proceedings of the 24th ACM SIGKDD international conference on knowledge discovery & data mining. 2018.([PDF](https://arxiv.org/pdf/1806.01973.pdf?source=post_page---------------------------))
 
-#About Recommendation
+# About Recommendation
 Yuan, Quan, et al. "Time-aware point-of-interest recommendation." Proceedings of the 36th international ACM SIGIR conference on Research and development in information retrieval. 2013.([PDF](https://www.cse.cuhk.edu.hk/irwin.king.new/_media/presentations/sigir13time-aware_point-of-interest_recommendation.pdf))
 
 #About Citation Network
 Gomez, Charles J., Andrew C. Herman, and Paolo Parigi. "Leading countries in global science increasingly receive more citations than other countries doing similar research." Nature Human Behaviour (2022): 1-11.([PDF](https://www.nature.com/articles/s41562-022-01351-5))
 
-#About Mobile 
+# About Mobile 
 Lai, Zeqi, et al. "Furion: Engineering high-quality immersive virtual reality on today's mobile devices." Proceedings of the 23rd Annual International Conference on Mobile Computing and Networking. 2017.([PDF](https://dl.acm.org/doi/pdf/10.1145/3117811.3117815))
 
 Tan, Sheng, Jie Yang, and Yingying Chen. "Enabling fine-grained finger gesture recognition on commodity wifi devices." IEEE Transactions on Mobile Computing (2020).([PDF](https://par.nsf.gov/servlets/purl/10291093))
 
 Sivanathan, Arunan, et al. "Classifying IoT devices in smart environments using network traffic characteristics." IEEE Transactions on Mobile Computing 18.8 (2018): 1745-1759.([PDF](https://par.nsf.gov/servlets/purl/10291093))
 
-#About Cross
+# About Cross
 Kong, Xiangnan, Jiawei Zhang, and Philip S. Yu. "Inferring anchor links across multiple heterogeneous social networks." Proceedings of the 22nd ACM international conference on Information & Knowledge Management. 2013.([PDF](http://web.cs.wpi.edu/~xkong/publications/papers/cikm13.pdf))
 
 Zhang, Yutao, et al. "Cosnet: Connecting heterogeneous social networks with local and global consistency." Proceedings of the 21th ACM SIGKDD international conference on knowledge discovery and data mining. 2015.([PDF](http://kimiyoung.github.io/papers/zhang-kdd-2015.pdf))
