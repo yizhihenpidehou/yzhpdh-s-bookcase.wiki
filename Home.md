@@ -37,8 +37,10 @@ Ying, Rex, et al. "Graph convolutional neural networks for web-scale recommender
 # About Recommendation
 Yuan, Quan, et al. "Time-aware point-of-interest recommendation." Proceedings of the 36th international ACM SIGIR conference on Research and development in information retrieval. 2013.([PDF](https://www.cse.cuhk.edu.hk/irwin.king.new/_media/presentations/sigir13time-aware_point-of-interest_recommendation.pdf))
 
-#About Citation Network
+#About Citation Network & Collaboration
 Gomez, Charles J., Andrew C. Herman, and Paolo Parigi. "Leading countries in global science increasingly receive more citations than other countries doing similar research." Nature Human Behaviour (2022): 1-11.([PDF](https://www.nature.com/articles/s41562-022-01351-5))
+
+Zeng, An, et al. "Impactful scientists have higher tendency to involve collaborators in new topics." Proceedings of the National Academy of Sciences 119.33 (2022): e2207436119.([PDF](https://www.pnas.org/doi/abs/10.1073/pnas.2207436119))
 
 # About Mobile 
 Lai, Zeqi, et al. "Furion: Engineering high-quality immersive virtual reality on today's mobile devices." Proceedings of the 23rd Annual International Conference on Mobile Computing and Networking. 2017.([PDF](https://dl.acm.org/doi/pdf/10.1145/3117811.3117815))
@@ -46,6 +48,8 @@ Lai, Zeqi, et al. "Furion: Engineering high-quality immersive virtual reality on
 Tan, Sheng, Jie Yang, and Yingying Chen. "Enabling fine-grained finger gesture recognition on commodity wifi devices." IEEE Transactions on Mobile Computing (2020).([PDF](https://par.nsf.gov/servlets/purl/10291093))
 
 Sivanathan, Arunan, et al. "Classifying IoT devices in smart environments using network traffic characteristics." IEEE Transactions on Mobile Computing 18.8 (2018): 1745-1759.([PDF](https://par.nsf.gov/servlets/purl/10291093))
+
+Liu, Yuxin, et al. "Vronicle: verifiable provenance for videos from mobile devices." Proceedings of the 20th Annual International Conference on Mobile Systems, Applications and Services. 2022.([PDF](https://dl.acm.org/doi/pdf/10.1145/3498361.3538943))
 
 # About Cross
 Kong, Xiangnan, Jiawei Zhang, and Philip S. Yu. "Inferring anchor links across multiple heterogeneous social networks." Proceedings of the 22nd ACM international conference on Information & Knowledge Management. 2013.([PDF](http://web.cs.wpi.edu/~xkong/publications/papers/cikm13.pdf))
@@ -58,3 +62,10 @@ Shu, Kai, et al. "User identity linkage across online social networks: A review.
 ([PDF](http://www.cs.iit.edu/~kshu/files/kdd_exp_kai.pdf))
 
 Chen, Wei, et al. "Exploiting spatio-temporal user behaviors for user linkage." Proceedings of the 2017 ACM on Conference on Information and Knowledge Management. 2017.([PDF](https://drive.google.com/file/d/1bjM2d0uHdOa0az7TNqg7SvcDv2sQKF-V/view))
+
+Jiao, Yizhu, et al. "Collective link prediction oriented network embedding with hierarchical graph attention." Proceedings of the 28th ACM international conference on information and knowledge management. 2019.([PDF](https://dl.acm.org/doi/pdf/10.1145/3357384.3357990))
+
+
+#Other
+Lundberg, Scott M., et al. "From local explanations to global understanding with explainable AI for trees." Nature machine intelligence 2.1 (2020): 56-67.([PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7326367/))
+
