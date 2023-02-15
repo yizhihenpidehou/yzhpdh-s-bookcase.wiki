@@ -66,10 +66,10 @@ Chen, Wei, et al. "Exploiting spatio-temporal user behaviors for user linkage." 
 Jiao, Yizhu, et al. "Collective link prediction oriented network embedding with hierarchical graph attention." Proceedings of the 28th ACM international conference on information and knowledge management. 2019.([PDF](https://dl.acm.org/doi/pdf/10.1145/3357384.3357990))
 
 
-#Other
+# Other
 Lundberg, Scott M., et al. "From local explanations to global understanding with explainable AI for trees." Nature machine intelligence 2.1 (2020): 56-67.([PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7326367/))
 
-#About Hypergraph
+# About Hypergraph
 Yadati, Naganand, et al. "NHP: Neural hypergraph link prediction." Proceedings of the 29th ACM International Conference on Information & Knowledge Management. 2020.([PDF](https://drive.google.com/file/d/1-s51WhKalLoKjLi38bnLdZbweDScacQe/view))
 
 Bai, Song, Feihu Zhang, and Philip HS Torr. "Hypergraph convolution and hypergraph attention." Pattern Recognition 110 (2021): 107637.
