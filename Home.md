@@ -71,12 +71,20 @@ Lundberg, Scott M., et al. "From local explanations to global understanding with
 
 # About Hypergraph
 Yadati, Naganand, et al. "NHP: Neural hypergraph link prediction." Proceedings of the 29th ACM International Conference on Information & Knowledge Management. 2020.([PDF](https://drive.google.com/file/d/1-s51WhKalLoKjLi38bnLdZbweDScacQe/view))
+([code](https://drive.google.com/file/d/1pgSPvv6Y23X5cPiShCpF4bU8eqz_34YE/view?usp=sharing))
 
 Bai, Song, Feihu Zhang, and Philip HS Torr. "Hypergraph convolution and hypergraph attention." Pattern Recognition 110 (2021): 107637.
 ([PDF](https://arxiv.org/pdf/1901.08150.pdf))
-
+([code]())
 Sun, Xiangguo, et al. "Heterogeneous hypergraph embedding for graph classification." Proceedings of the 14th ACM international conference on web search and data mining. 2021.([PDF](https://arxiv.org/pdf/2010.10728.pdf))
+([code](https://xiangguosun.mystrikingly.com))
 
 Fu, Sichao, et al. "HpLapGCN: Hypergraph p-Laplacian graph convolutional networks." Neurocomputing 362 (2019): 166-174. ([PDF](https://viplab.cis.um.edu.mo/publications/journal/HpLapGCN%20Hypergraph%20p-Laplacian%20graph%20convolutional%20networks.pdf))
 
 Xia, Xin, et al. "Self-supervised hypergraph convolutional networks for session-based recommendation." Proceedings of the AAAI conference on artificial intelligence. Vol. 35. No. 5. 2021. ([PDF](https://ojs.aaai.org/index.php/AAAI/article/view/16578))
+([code](https://github.com/xiaxin1998/DHCN))
+
+Chen, Zirui, et al. "POSE: A Positional Embedding Model for Knowledge Hypergraph Link Prediction." Web and Big Data: 6th International Joint Conference, APWeb-WAIM 2022, Nanjing, China, November 25–27, 2022, Proceedings, Part II. Cham: Springer Nature Switzerland, 2023. ([PDF](https://link.springer.com/chapter/10.1007/978-3-031-25198-6_25)) 
+([code](https://github.com/zirui-chen/POSE))
+
+
