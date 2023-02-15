@@ -84,7 +84,12 @@ Fu, Sichao, et al. "HpLapGCN: Hypergraph p-Laplacian graph convolutional network
 Xia, Xin, et al. "Self-supervised hypergraph convolutional networks for session-based recommendation." Proceedings of the AAAI conference on artificial intelligence. Vol. 35. No. 5. 2021. ([PDF](https://ojs.aaai.org/index.php/AAAI/article/view/16578))
 ([code](https://github.com/xiaxin1998/DHCN))
 
-Chen, Zirui, et al. "POSE: A Positional Embedding Model for Knowledge Hypergraph Link Prediction." Web and Big Data: 6th International Joint Conference, APWeb-WAIM 2022, Nanjing, China, November 25–27, 2022, Proceedings, Part II. Cham: Springer Nature Switzerland, 2023. ([PDF](https://link.springer.com/chapter/10.1007/978-3-031-25198-6_25)) 
+Chen, Zirui, et al. "POSE: A Positional Embedding Model for Knowledge Hypergraph Link Prediction." Web and Big Data: 6th International Joint Conference, APWeb-WAIM 2022, Nanjing, China, November 25–27, 2022, Proceedings, Part II. Cham: Springer Nature Switzerland, 2023. ([PDF]([PDF]https://link.springer.com/chapter/10.1007/978-3-031-25198-6_25)) 
 ([code](https://github.com/zirui-chen/POSE))
 
+Li, Kunhao, Zhenhua Huang, and Zhaohong Jia. "RAHG: A Role-Aware Hypergraph Neural Network for Node Classification in Graphs." IEEE Transactions on Network Science and Engineering (2023).
+([PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10039676)) 
+([code](https://github.com/PreckLi/RAHG))
 
+Amini, Abbas, et al. "Soft hypergraph for modeling global interactions via social media networks." Expert Systems with Applications 203 (2022): 117466.
+([PDF](https://www.sciencedirect.com/science/article/pii/S0957417422007977)) 
