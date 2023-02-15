@@ -75,7 +75,7 @@ Yadati, Naganand, et al. "NHP: Neural hypergraph link prediction." Proceedings o
 
 Bai, Song, Feihu Zhang, and Philip HS Torr. "Hypergraph convolution and hypergraph attention." Pattern Recognition 110 (2021): 107637.
 ([PDF](https://arxiv.org/pdf/1901.08150.pdf))
-([code]())
+
 Sun, Xiangguo, et al. "Heterogeneous hypergraph embedding for graph classification." Proceedings of the 14th ACM international conference on web search and data mining. 2021.([PDF](https://arxiv.org/pdf/2010.10728.pdf))
 ([code](https://xiangguosun.mystrikingly.com))
 
