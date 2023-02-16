@@ -95,3 +95,47 @@ Li, Kunhao, Zhenhua Huang, and Zhaohong Jia. "RAHG: A Role-Aware Hypergraph Neur
 
 Amini, Abbas, et al. "Soft hypergraph for modeling global interactions via social media networks." Expert Systems with Applications 203 (2022): 117466.
 ([PDF](https://www.sciencedirect.com/science/article/pii/S0957417422007977)) 
+
+Xu, Chenxin, et al. "Groupnet: Multiscale hypergraph neural networks for trajectory prediction with relational reasoning." Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2022.
+([PDF](https://openaccess.thecvf.com/content/CVPR2022/papers/Xu_GroupNet_Multiscale_Hypergraph_Neural_Networks_for_Trajectory_Prediction_With_Relational_CVPR_2022_paper.pdf))
+([code](https://github.com/MediaBrain-SJTU/GroupNet))
+
+Sun, Yuting, et al. "Hypergraph regularized semi-supervised support vector machine." Information Sciences 591 (2022): 400-421.
+([PDF](https://www.sciencedirect.com/science/article/pii/S0020025522000615))
+
+La Gatta, Valerio, et al. "Music recommendation via hypergraph embedding." IEEE Transactions on Neural Networks and Learning Systems (2022).
+([PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9709542))
+
+Ma, Xiang, et al. "Fuzzy hypergraph network for recommending top-K profitable stocks." Information Sciences 613 (2022): 239-255.
+([PDF](https://www.sciencedirect.com/science/article/pii/S0020025522010556))
+
+Wang, Zhihui, et al. "A hypergraph-based framework for personalized recommendations via user preference and dynamics clustering." Expert Systems with Applications 204 (2022): 117552.
+([PDF](https://www.sciencedirect.com/science/article/pii/S0957417422008703))
+
+Wang, Jingcheng, et al. "Multitask hypergraph convolutional networks: a heterogeneous traffic prediction framework." IEEE Transactions on Intelligent Transportation Systems 23.10 (2022): 18557-18567.
+([PDF](https://arxiv.org/pdf/2203.16939.pdf))
+
+
+Ji, Junzhong, Yating Ren, and Minglong Lei. "FC–HAT: Hypergraph attention network for functional brain network classification." Information Sciences 608 (2022): 1301-1316.
+([PDF](https://www.sciencedirect.com/science/article/pii/S0020025522007307))
+
+Zhen, Yaoming, and Junhui Wang. "Community detection in general hypergraph via graph embedding." Journal of the American Statistical Association (2022): 1-10.
+([PDF](https://arxiv.org/pdf/2103.15035.pdf))
+
+Yang, Yuhao, et al. "Multi-behavior hypergraph-enhanced transformer for sequential recommendation." Proceedings of the 28th ACM SIGKDD conference on knowledge discovery and data mining. 2022.
+([PDF](https://arxiv.org/pdf/2207.05584.pdf))
+
+Li, Mengran, et al. "Multi-view hypergraph neural networks for student academic performance prediction." Engineering Applications of Artificial Intelligence 114 (2022): 105174.
+([PDF](https://www.sciencedirect.com/science/article/pii/S0952197622002809))
+
+Heo, Yu-Jung, et al. "Hypergraph transformer: Weakly-supervised multi-hop reasoning for knowledge-based visual question answering." arXiv preprint arXiv:2204.10448 (2022).
+([PDF](https://arxiv.org/pdf/2204.10448.pdf))
+
+Xia, Lianghao, Chao Huang, and Chuxu Zhang. "Self-supervised hypergraph transformer for recommender systems." Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2022.
+([PDF](https://arxiv.org/pdf/2207.14338.pdf))
+
+Landry, Nicholas W., and Juan G. Restrepo. "Hypergraph assortativity: A dynamical systems perspective." Chaos: An Interdisciplinary Journal of Nonlinear Science 32.5 (2022): 053113.
+([PDF](https://arxiv.org/pdf/2109.01099.pdf))
+
+Han, Jiadi, et al. "DH-HGCN: Dual homogeneity hypergraph convolutional network for multiple social recommendations." Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval. 2022.
+([PDF](https://web.archive.org/web/20220711223854id_/https://dl.acm.org/doi/pdf/10.1145/3477495.3531828))
