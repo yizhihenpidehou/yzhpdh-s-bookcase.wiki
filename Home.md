@@ -153,6 +153,14 @@ Bai, Song, Feihu Zhang, and Philip HS Torr. "Hypergraph convolution and hypergra
 
 Fu, Sichao, et al. "HpLapGCN: Hypergraph p-Laplacian graph convolutional networks." Neurocomputing 362 (2019): 166-174. ([PDF](https://viplab.cis.um.edu.mo/publications/journal/HpLapGCN%20Hypergraph%20p-Laplacian%20graph%20convolutional%20networks.pdf))
 
+## 异构图
+
+Liu, Jie, et al. "Meta-HGT: Metapath-aware HyperGraph Transformer for heterogeneous information network embedding." Neural Networks 157 (2023): 65-76.
+
+## 动态图
+
+Huang, Jin, et al. "HyperDNE: Enhanced Hypergraph Neural Network for Dynamic Network Embedding." Neurocomputing (2023).
+([PDF](https://www.sciencedirect.com/science/article/abs/pii/S0925231223000504))
 
 ## 指标
 
