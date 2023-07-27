@@ -1,0 +1,2 @@
+1. Xiao, Wenxin, et al. "Recommending good first issues in GitHub OSS projects." Proceedings of the 44th International Conference on Software Engineering. 2022.[PDF](https://dl.acm.org/doi/pdf/10.1145/3510003.3510196) 【预测哪些issues会被项目维护者标为Good First Issues】
+ 
