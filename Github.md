@@ -8,3 +8,16 @@
 4. Dey, Tapajit, et al. "Detecting and characterizing bots that commit code." Proceedings of the 17th international conference on mining software repositories. 2020.【文章的features围绕commit message、commit association、author name展开。BIMAN由BIN(name)、BIM(commit message）、BICA(commit Association)三个子模块组成，每个子模块可以单独执行，文章将每个模块的输出作为最终预测模块的输出，判断是否为bot】
 
 5. Bao, Lingfeng, et al. "A large scale study of long-time contributor prediction for GitHub projects." IEEE Transactions on Software Engineering 47.6 (2019): 1277-1298. 【通过建立一个基于newcomer第一个月的开发活动的预测模型，预测一个开发者是否会成为该仓库的长期贡献者；根据GITHUB数据提取了63个特性，这些特性属于五个维度：开发人员简介、存储库简介、开发人员每月活动、存储库月活动和协作网络】
+
+6. Dey, Tapajit, Bogdan Vasilescu, and Audris Mockus. "An exploratory study of bot commits." Proceedings of the IEEE/ACM 42nd international conference on software engineering workshops. 2020. [(PDF)](https://arxiv.org/pdf/2003.07961.pdf)
+**Background:** Bots help automate many of the tasks performed by software developers and are widely used to commit code in various social coding platforms.
+**Motivation:** At present, it is not clear what types of activities these bots perform and understanding it may help design better bots, and find application areas which might benefit from bot adoption.
+**Method:** 12,326,137 commits made by 461 popular bots (that made at least 1000 commits) were examined to identify the frequency and the type of files added/ deleted/ modified by the commits, and association rule mining was used to identify the types of files modified together.
+**Result:** 
+* Bots are mostly taking care of file updates, and update a small
+number of files per commit
+* The majority of bot commits comprises frequent updates to configuration, documentation, and data.
+* Bots seem to be more active in Web-interface-related projects, since the majority of bot commits involves changes to HTML,JavaScript, and JSON files.
+
+
+
