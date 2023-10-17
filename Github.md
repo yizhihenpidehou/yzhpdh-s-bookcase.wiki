@@ -25,4 +25,14 @@
 
 7. Gong, Qingyuan, et al. "Detecting malicious accounts in online developer communities using deep learning." Proceedings of the 28th ACM International Conference on Information and Knowledge Management. 2019. [(PDF)](https://helda.helsinki.fi/server/api/core/bitstreams/900f61db-d182-4f6e-b9c2-1220f44771af/content)
 
+8. Liao, Zhifang, et al. "BDGOA: A bot detection approach for GitHub OAuth Apps." Intelligent and Converged Networks (2023) [(PDF)](https://www.sciopen.com/article/pdf/10.23919/ICN.2023.0006.pdf?ifPreview=0) 【在bothunter的基础上多提了些特征】
+
+9. R. He, H. He, Y. Zhang and M. Zhou, "Automating Dependency Updates in Practice: An Exploratory Study on GitHub Dependabot," in IEEE Transactions on Software Engineering, vol. 49, no. 8, pp. 4004-4022, Aug. 2023, doi: 10.1109/TSE.2023.3278129.[(PDF)](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10130588) 【对Dependabot的深入分析】
+
+10. A. Ghorbani et al., "Autonomy Is An Acquired Taste: Exploring Developer Preferences for GitHub Bots," 2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE), Melbourne, Australia, 2023, pp. 1405-1417, doi: 10.1109/ICSE48619.2023.00123.[(PDF)](https://arxiv.org/pdf/2302.05048.pdf) 【This paper examined the factors influencing developer perceptions of GitHub bots】
+
+11. Chidambaram, Natarajan, Alexandre Decan, and Tom Mens. "Distinguishing Bots From Human Developers Based on Their GitHub Activity Types." Seminar on Advanced Techniques and Tools for Software Evolution (SATToSE). CEUR. 2023.[(PDF)](https://orbi.umons.ac.be/bitstream/20.500.12907/46176/1/Distinguishing%20%20Bots%20From%20Human%20Developers%20Based%20On%20Their%20GitHub%20Activity%20Types.pdf) 【This paper proposes some features of bot】
+
+
+
 
