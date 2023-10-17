@@ -23,5 +23,6 @@
    * The majority of bot commits comprises frequent updates to configuration, documentation, and data.
    * Bots seem to be more active in Web-interface-related projects, since the majority of bot commits involves changes to HTML,JavaScript, and JSON files.
 
+7. Gong, Qingyuan, et al. "Detecting malicious accounts in online developer communities using deep learning." Proceedings of the 28th ACM International Conference on Information and Knowledge Management. 2019. [(PDF)](https://helda.helsinki.fi/server/api/core/bitstreams/900f61db-d182-4f6e-b9c2-1220f44771af/content)
 
 
