@@ -10,9 +10,9 @@
 5. Bao, Lingfeng, et al. "A large scale study of long-time contributor prediction for GitHub projects." IEEE Transactions on Software Engineering 47.6 (2019): 1277-1298. 【通过建立一个基于newcomer第一个月的开发活动的预测模型，预测一个开发者是否会成为该仓库的长期贡献者；根据GITHUB数据提取了63个特性，这些特性属于五个维度：开发人员简介、存储库简介、开发人员每月活动、存储库月活动和协作网络】
 
 6. Dey, Tapajit, Bogdan Vasilescu, and Audris Mockus. "An exploratory study of bot commits." Proceedings of the IEEE/ACM 42nd international conference on software engineering workshops. 2020. [(PDF)](https://arxiv.org/pdf/2003.07961.pdf)
-**Background:** Bots help automate many of the tasks performed by software developers and are widely used to commit code in various social coding platforms.
+  **Background:** Bots help automate many of the tasks performed by software developers and are widely used to commit code in various social coding platforms.
 
-**Motivation:** At present, it is not clear what types of activities these bots perform and understanding it may help design better bots, and find application areas which might benefit from bot adoption.
+  **Motivation:** At present, it is not clear what types of activities these bots perform and understanding it may help design better bots, and find application areas which might benefit from bot adoption.
 
 **Method:** 12,326,137 commits made by 461 popular bots (that made at least 1000 commits) were examined to identify the frequency and the type of files added/ deleted/ modified by the commits, and association rule mining was used to identify the types of files modified together.
 
