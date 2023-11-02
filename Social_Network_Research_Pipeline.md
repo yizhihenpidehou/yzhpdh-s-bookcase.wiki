@@ -27,7 +27,7 @@
 【gharchive + 分析角度（社交互惠、用户活跃度与欢迎程度的关系、活动和合作的地理特征）；探讨了GitHub作为社交网络和开源社区的双重性质，发现GitHub中的社交属性大多呈现幂律分布[]的规律.而与传统的在线社交网络不同之处在于GitHub上的社交关系90.4%是单向的，而Flicker中只有32%是单向的，由此说明了用户在GitHub中建立双向的社交联系的意识不是非常强烈，这可能是因为GitHub作为一个代码协作平台，其中的用户更注重与代码仓库的交互】
 
 3. Claes, M., Mäntylä, M. V., Kuutila, M., & Adams, B. (2018, May). Do programmers work at night or during the weekend?. In Proceedings of the 40th International Conference on Software Engineering (pp. 705-715).
-【】
+【]编写了自定义脚本，从所有代码存储库中提取提交（代码更改）、相关的时间戳和作者的列表;86个大型开源软件项目和1个工业项目的提交活动的时间戳进行分析，发现软件工程师的工作时间并不规律，且与工作性质和项目需求有关.他们首先利用从相关企业获得的开发数据分析软件开发者在一周中的不同天数和一周中的不同小时数中，提交次数的分布情况，总结他们的开发模式.在此基础上，他们探索例如项目类型、时间推移等因素对开发模式影响，发现虽然90%的项目有类似的工作时间，但从较大的工作日内完成的提交量的偏差可以总结出项目之间的工作模式差异仍然相当大.】
 
 4. Gilani, Z., Farahbakhsh, R., Tyson, G., & Crowcroft, J. (2019). A large-scale behavioural analysis of bots and humans on twitter. ACM Transactions on the Web (TWEB), 13(1), 1-23.
 【】
