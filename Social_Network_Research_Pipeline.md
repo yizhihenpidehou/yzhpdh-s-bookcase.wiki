@@ -19,6 +19,7 @@
 【构建一个错误信息图像数据集，这些图像来源于Twitter上的包含图片的与COVID-19相关的推文.他们的做法是利用Twitter API从COVID-19相关标签下爬取大量相关推文，接下来利用哈希和聚类方法将视觉上相似的图片进行分组，最后由两位研究者进行手工标注.首先两位标注者将图片集合分为有信息图片与无信息图片，有无信息的标准在于图片中是否包含与COVID-19相关的视觉线索，随后根据这些有信息图片，他们确定了五种类型的错误信息标准，只要待标定图片符合其中任一标准就会被打上包含不准确信息图片的标签.】
 
 # Data Analysis
+ Account Reciprocity是一个频繁出现的标题（本质是社会关系）
 
 1. Chen, Y., Hu, J., Xiao, Y., Li, X., & Hui, P. (2020). Understanding the user behavior of foursquare: A data-driven study on a global scale. IEEE Transactions on Computational Social Systems, 7(4), 1019-1032.
 【foursquare爬虫；探讨了基于地理位置的社交网络，通过对Foursquare中6000多万用户进行行为研究，他们发现Foursquare网络中用户的双向关系呈现适中的水平，不仅如此通过对该网络结构的最大强连通分量与最大弱连通分量的研究，他们发现Foursquare上的大多数用户与其他用户是弱连接的.不仅如此，他们利用Foursquare中用户的tip信息进一步从时空维度揭示用户的行为模式，从发布内容维度分析用户行为中潜藏的情感倾向】
@@ -27,10 +28,11 @@
 【gharchive + 分析角度（社交互惠、用户活跃度与欢迎程度的关系、活动和合作的地理特征）；探讨了GitHub作为社交网络和开源社区的双重性质，发现GitHub中的社交属性大多呈现幂律分布[]的规律.而与传统的在线社交网络不同之处在于GitHub上的社交关系90.4%是单向的，而Flicker中只有32%是单向的，由此说明了用户在GitHub中建立双向的社交联系的意识不是非常强烈，这可能是因为GitHub作为一个代码协作平台，其中的用户更注重与代码仓库的交互】
 
 3. Claes, M., Mäntylä, M. V., Kuutila, M., & Adams, B. (2018, May). Do programmers work at night or during the weekend?. In Proceedings of the 40th International Conference on Software Engineering (pp. 705-715).
-【]编写了自定义脚本，从所有代码存储库中提取提交（代码更改）、相关的时间戳和作者的列表;86个大型开源软件项目和1个工业项目的提交活动的时间戳进行分析，发现软件工程师的工作时间并不规律，且与工作性质和项目需求有关.他们首先利用从相关企业获得的开发数据分析软件开发者在一周中的不同天数和一周中的不同小时数中，提交次数的分布情况，总结他们的开发模式.在此基础上，他们探索例如项目类型、时间推移等因素对开发模式影响，发现虽然90%的项目有类似的工作时间，但从较大的工作日内完成的提交量的偏差可以总结出项目之间的工作模式差异仍然相当大.】
+【编写了自定义脚本，从所有代码存储库中提取提交（代码更改）、相关的时间戳和作者的列表;86个大型开源软件项目和1个工业项目的提交活动的时间戳进行分析，发现软件工程师的工作时间并不规律，且与工作性质和项目需求有关.他们首先利用从相关企业获得的开发数据分析软件开发者在一周中的不同天数和一周中的不同小时数中，提交次数的分布情况，总结他们的开发模式.在此基础上，他们探索例如项目类型、时间推移等因素对开发模式影响，发现虽然90%的项目有类似的工作时间，但从较大的工作日内完成的提交量的偏差可以总结出项目之间的工作模式差异仍然相当大.】
 
 4. Gilani, Z., Farahbakhsh, R., Tyson, G., & Crowcroft, J. (2019). A large-scale behavioural analysis of bots and humans on twitter. ACM Transactions on the Web (TWEB), 13(1), 1-23.
-【】
+【**构建、预处理数据集twitter bot数据集;** 提供了对OSN中机器人的分析，并通过手工标注的方式提供了一个Twitter平台上的人类/机器人标签数据集.随后他们分别从机器人生成的内容和机器人诱发的网络流量类型两个角度出发识别机器人的活动模式以及与人类用户相比的异常之处.他们分别对比了100K与10M大小的Twitter转发引用图在保留机器人连接与移除机器人连接这两种情况下的差距，最后分析得出虽然人类用户对社交网络的内容产生更加重要，但是机器人用户对于信息的传播有着难以替代的地位.
+】
 
 5. Gao, Y., Sang, J., Fu, C., Wang, Z., Ren, T., & Xu, C. (2020). Metadata connector: Exploiting hashtag and tag for cross-OSN event search. IEEE Transactions on Multimedia, 23, 510-523.
 【】
