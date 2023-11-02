@@ -20,4 +20,10 @@
 
 # Data Analysis
 
+1. Chen, Y., Hu, J., Xiao, Y., Li, X., & Hui, P. (2020). Understanding the user behavior of foursquare: A data-driven study on a global scale. IEEE Transactions on Computational Social Systems, 7(4), 1019-1032.
+【foursquare爬虫；探讨了基于地理位置的社交网络，通过对Foursquare中6000多万用户进行行为研究，他们发现Foursquare网络中用户的双向关系呈现适中的水平，不仅如此通过对该网络结构的最大强连通分量与最大弱连通分量的研究，他们发现Foursquare上的大多数用户与其他用户是弱连接的.不仅如此，他们利用Foursquare中用户的tip信息进一步从时空维度揭示用户的行为模式，从发布内容维度分析用户行为中潜藏的情感倾向】
+
+2. Lima, A., Rossi, L., & Musolesi, M. (2014, May). Coding together at scale: GitHub as a collaborative social network. In Proceedings of the international AAAI conference on web and social media (Vol. 8, No. 1, pp. 295-304).
+【gharchive + 分析角度（社交互惠、用户活跃度与欢迎程度的关系、活动和合作的地理特征）；探讨了GitHub作为社交网络和开源社区的双重性质，发现GitHub中的社交属性大多呈现幂律分布[]的规律.而与传统的在线社交网络不同之处在于GitHub上的社交关系90.4%是单向的，而Flicker中只有32%是单向的，由此说明了用户在GitHub中建立双向的社交联系的意识不是非常强烈，这可能是因为GitHub作为一个代码协作平台，其中的用户更注重与代码仓库的交互】
+
 # Downstream task - Prediction
