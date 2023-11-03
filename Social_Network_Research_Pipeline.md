@@ -39,3 +39,17 @@
 
 
 # Downstream task - Prediction
+
+1. Alan Mislove, Bimal Viswanath, Krishna P. Gummadi, Peter Druschel. You Are Who You Know: Inferring User Profiles in Online Social Networks. Proc. of ACM WSDM, 2010.
+【受到图上社区检测算法的启发，设计了一个用户属性推测算法，仅需要输入20%的用户子集和该用户的社交网络图，就能以95%的准确率推断出剩下的属于该大学的剩余用户，在入学年份、专业等用户属性信息的推断能力上也优于其他方法. 】
+
+2. Jitao Sang, Ming Yan, Changsheng Xu. Understanding Dynamic Cross-OSN Associations for Cold-Start Recommendation. IEEE Transactions on Multimedia, 2018, 20(12):3439-3451.
+【跨站动态建模，受用户行为大多分布在不同OSN中这一线索的启发，提出了一个动态跨社交网络关联挖掘的框架.只需要利用用户在Twitter上的动态行为模式，可以预测用户在YouTube上的偏好，为视频推荐冷启动问题提供帮助.】
+
+3. Nur Al Hasan Haldar, Jianxin Li, Mark Reynolds, Timos Sellis, Jeffrey Xu Yu. Location prediction in large-scale social networks: an in-depth benchmarking study. VLDB Journal, 2019, 28(5): 623-648.
+【总结了不同类型的地理位置预测模型在不同上下文情况（不同社交网络、用户类型、地点稀疏性）下的性能差异，得出的结果表明预测的准确性严重依赖领域信息的丰富程度；且利用新预测节点的位置迭代更新，可以预测其他节点的位置，基于这种思想的全局推断技术对于稀疏图来讲是更有效的工具.】
+
+4. 
+
+3.  
+
