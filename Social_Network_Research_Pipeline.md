@@ -1,5 +1,8 @@
 # Data Collection
 
+Gjoka, Minas, et al. "Practical recommendations on crawling online social networks." IEEE Journal on Selected Areas in Communications 29.9 (2011): 1872-1892.
+【对比了爬取社交网络图的不同方法，发现与普通的广度优先搜索算法和随机游走算法相比，重加权随机游走的采样方法可以有效实现无偏采样. 】
+
 1. Ding, C., Chen, Y., & Fu, X. (2013, October). Crowd crawling: Towards collaborative data collection for large-scale online social networks. In Proceedings of the first ACM conference on Online social networks (pp. 183-188).
 【本论文的主要贡献有三方面。首先，我们提出并阐述了众包爬取，这是一种用于在线社交网络的分布式数据收集框架。其次，我们设计了一个实用的众包爬取系统，该系统能够高效可靠地工作。第三，我们实现了众包爬取的原型，并在PlanetLab上进行了部署。我们使用了一个可行的微博爬取示例来评估众包爬取的原型。】
 
@@ -18,6 +21,13 @@
 6. Wang, Y., Ling, C., & Stringhini, G. (2023). Understanding the Use of Images to Spread COVID-19 Misinformation on Twitter. Proceedings of the ACM on Human-Computer Interaction, 7(CSCW1), 1-32.
 【构建一个错误信息图像数据集，这些图像来源于Twitter上的包含图片的与COVID-19相关的推文.他们的做法是利用Twitter API从COVID-19相关标签下爬取大量相关推文，接下来利用哈希和聚类方法将视觉上相似的图片进行分组，最后由两位研究者进行手工标注.首先两位标注者将图片集合分为有信息图片与无信息图片，有无信息的标准在于图片中是否包含与COVID-19相关的视觉线索，随后根据这些有信息图片，他们确定了五种类型的错误信息标准，只要待标定图片符合其中任一标准就会被打上包含不准确信息图片的标签.】
 
+7. Paschalides, D., Stephanidis, D., Andreou, A., Orphanou, K., Pallis, G., Dikaiakos, M. D., & Markatos, E. (2020). Mandola: A big-data processing and visualization platform for monitoring and detecting online hate speech. ACM Transactions on Internet Technology (TOIT), 20(2), 1-21.
+【论文中提出了一个检测和可视化网络上的仇恨言论的数据采集过程，通过Twitter的流数据接口获取推文数据，获取的推文数据进行清理和规范化处理,包括去除URL、标点符号,扩展缩写词,标准化话题标签等,以便后续的仇恨言论检测模块使用，使用自然语言处理技术进行情感分析,以及传统机器学习和深度学习模型对文本进行仇恨言论分类，用LDA话题模型技术对被检测为仇恨言论的文本进行话题分类,如性、种族、宗教等.】
+
+8. Nakajima, K., & Shudo, K. (2023). Random walk sampling in social networks involving private nodes. ACM Transactions on Knowledge Discovery from Data, 17(4), 1-28.
+【现有的OSN网络中存在私有节点，这些私有节点的邻居信息是无法被访问的，为了减少私有节点对马尔可夫性的破坏，他们提出了一个偏差估计器，用于估计由私有节点引起的网络大小、平均程度和节点标签密度的偏差，通过重新加权每个样本节点,减小了现有估计器中私密节点带来的偏差.】
+
+
 # Data Analysis
  Account Reciprocity是一个频繁出现的标题（本质是社会关系）
 
@@ -35,7 +45,10 @@
 】
 
 5. Gao, Y., Sang, J., Fu, C., Wang, Z., Ren, T., & Xu, C. (2020). Metadata connector: Exploiting hashtag and tag for cross-OSN event search. IEEE Transactions on Multimedia, 23, 510-523.
-【】
+【 提出跨OSN多模态信息整合。他们的基本做法是绘制每个平台下话题标签，他们发现这些OSN平台将话题标签作为OSN索引内容的常用工具，同时不同OSN平台下的话题标签之间既有重复性又有多样性，因此这些发现启发他们利用不同OSN平台下话题标签之间内部语义结构抽象出相应的底层主题，为他们后续进行跨平台信息整合提供了重要的线索.】
+
+
+
 
 
 # Downstream task - Prediction
