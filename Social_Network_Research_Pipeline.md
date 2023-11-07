@@ -27,3 +27,9 @@
 * Nakajima, K., & Shudo, K. (2023). Random walk sampling in social networks involving private nodes. ACM Transactions on Knowledge Discovery from Data, 17(4), 1-28.
 【现有的OSN网络中存在私有节点，这些私有节点的邻居信息是无法被访问的，为了减少私有节点对马尔可夫性的破坏，他们提出了一个偏差估计器，用于估计由私有节点引起的网络大小、平均程度和节点标签密度的偏差，通过重新加权每个样本节点,减小了现有估计器中私密节点带来的偏差.】
 
+* Kilic, Y., & Inan, A. (2023). Privacy Scoring Over OSNs: Shared Data Granularity as a Latent Dimension. ACM Transactions on the Web.
+【使用爬虫程序从LinkedIn专业社交网络收集5389个不同用户的真实配置文件数据，包括用户的教育历史、工作经验、联系方式等12个属性，使用爬虫程序从作者在LinkedIn的账户开始,以广度优先搜索的方式遍历该账户的整个网络(包括直接和间接连接),发现可以访问的配置文件。对于爬虫程序发现的每个用户配置文件,都用一个单独的程序检查该用户的个人主页。收集每个用户主页上可见的数据,包括教育历史、工作经验、联系方式等12个属性,以及用户之间的社交关系】
+
+* Wang, H., Fang, Y., Jiang, S., Chen, X., Peng, X., & Wang, W. (2023). Unveiling Qzone: A measurement study of a large-scale online social network. Information Sciences, 623, 146-163.
+【Qzone平台不为开发人员提供获取相关数据的API且它有严格的加密限制和验证码限制，以防止自动爬行收集；这篇工作研究QQ空间的登录和验证机制,通过抓取和分析浏览器与服务器之间的网络数据包,破解了密码加密过程和随机数,实现了自动登录。采用CAPTCHA识别模型,可以自动识别验证码,避免由于爬取过于频繁而出现验证码导致的爬取中断。设计包括账号信息爬虫、个人信息爬虫、发帖信息爬虫、互动信息爬虫等在内的分布式爬虫系统架构。采用多线程和循环爬取方法来提高效率，为后续的用户行为分析和网络分析奠定了数据基础】
+
