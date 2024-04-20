@@ -6,3 +6,5 @@
 
 [PDF](https://dl.acm.org/doi/pdf/10.1145/2499370.2462181)
 
+
+2. Anik, Md Saidul Hoque, et al. "iSpLib: A Library for Accelerating Graph Neural Networks using Auto-tuned Sparse Operations." arXiv preprint arXiv:2403.14853 (2024). 【预测当前环境下最优embedding大小】
