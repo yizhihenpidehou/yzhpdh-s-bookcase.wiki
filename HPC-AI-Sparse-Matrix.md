@@ -8,5 +8,5 @@
 
 3. Zhao, Yue, et al. "Bridging the gap between deep learning and sparse matrix format selection." Proceedings of the 23rd ACM SIGPLAN symposium on principles and practice of parallel programming. 2018. 【稀疏矩阵representatin + CNN（模型） + 迁移学习(针对cross-architecture)】
 
-> Automatic Selection of Sparse Matrix Representation on GPUs [PDF](https://www.cs.colostate.edu/~pouchet/doc/ics-article.15b.pdf)
-> SMAT: An Input Adaptive Auto-tuner for Sparse Matrix-vector Multiplication.[PDF](https://scholar.archive.org/work/vlzolkewx5gblmocjpx7rjhvly/access/wayback/http://www.ncic.ac.cn/~tgm/images/pldi13.pdf)
+* Automatic Selection of Sparse Matrix Representation on GPUs [PDF](https://www.cs.colostate.edu/~pouchet/doc/ics-article.15b.pdf)
+* SMAT: An Input Adaptive Auto-tuner for Sparse Matrix-vector Multiplication.[PDF](https://scholar.archive.org/work/vlzolkewx5gblmocjpx7rjhvly/access/wayback/http://www.ncic.ac.cn/~tgm/images/pldi13.pdf)
