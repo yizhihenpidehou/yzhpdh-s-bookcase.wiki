@@ -12,7 +12,13 @@
 * SMAT: An Input Adaptive Auto-tuner for Sparse Matrix-vector Multiplication.(2013 ICS)
 
 
+**System**
 
+1. Kyrola, Aapo, Guy Blelloch, and Carlos Guestrin. "{GraphChi}:{Large-Scale} graph computation on just a {PC}." 10th USENIX symposium on operating systems design and implementation (OSDI 12). 2012. [PDF](https://www.usenix.org/system/files/conference/osdi12/osdi12-final-126.pdf)
+
+2. Gonzalez, Joseph E., et al. "{PowerGraph}: distributed {Graph-Parallel} computation on natural graphs." 10th USENIX symposium on operating systems design and implementation (OSDI 12). 2012.[PDF](https://www.usenix.org/system/files/conference/osdi12/osdi12-final-167.pdf)
+
+3. Nguyen, Donald, Andrew Lenharth, and Keshav Pingali. "A lightweight infrastructure for graph analytics." Proceedings of the twenty-fourth ACM symposium on operating systems principles. 2013. [PDF](https://dl.acm.org/doi/pdf/10.1145/2517349.2522739)
 
 **Dataset**
 
