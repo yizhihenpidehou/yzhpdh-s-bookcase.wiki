@@ -38,7 +38,19 @@
 
 • Share operational experiences running large-scale production applications on existing MapReduce infrastructure.
 
-• Contribution of production code (including all extensions described in this paper) into the open-source Apache Giraph project.
+• Contribution of production code (including all extensions described in this paper) into the open-source Apache Giraph project.
+
+5. Han, Wook-Shin, et al. "TurboGraph: a fast parallel graph engine handling billion-scale graphs in a single PC." Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining. 2013.
+
+单机；
+Background:
+
+* Graphs are used to model many real objects such as social networks, web graphs, chemical compounds, and biological structures.
+
+* The size of real graphs is very large. For example, Facebook reached one billion users on Oct.
+
+6. Cheng, Jiefeng, et al. "VENUS: Vertex-centric streamlined graph computation on a single PC." 2015 IEEE 31st International Conference on Data Engineering. IEEE, 2015.
+
 
 **Dataset**
 
