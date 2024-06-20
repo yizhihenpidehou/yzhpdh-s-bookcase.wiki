@@ -25,6 +25,7 @@
 
 4. Ching, Avery, et al. "One trillion edges: Graph processing at facebook-scale." Proceedings of the VLDB Endowment 8.12 (2015): 1804-1815.
 [PDF](https://www.vldb.org/pvldb/vol8/p1804-ching.pdf)
+
 • Present usability, performance, and scalability improvements for Apache Giraph that enable trillion edge graph computations.
 • Describe extensions to the Pregel model and why we found them useful for our graph applications.
 • Real-world applications and their performance on the Facebook graph.
