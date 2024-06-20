@@ -23,6 +23,14 @@
 3. Nguyen, Donald, Andrew Lenharth, and Keshav Pingali. "A lightweight infrastructure for graph analytics." Proceedings of the twenty-fourth ACM symposium on operating systems principles. 2013. [PDF](https://dl.acm.org/doi/pdf/10.1145/2517349.2522739)
 【有些晦涩，先不细看】
 
+4. Ching, Avery, et al. "One trillion edges: Graph processing at facebook-scale." Proceedings of the VLDB Endowment 8.12 (2015): 1804-1815.
+[PDF](https://www.vldb.org/pvldb/vol8/p1804-ching.pdf)
+• Present usability, performance, and scalability improvements for Apache Giraph that enable trillion edge graph computations.
+• Describe extensions to the Pregel model and why we found them useful for our graph applications.
+• Real-world applications and their performance on the Facebook graph.
+• Share operational experiences running large-scale production applications on existing MapReduce infrastructure.
+• Contribution of production code (including all extensions described in this paper) into the open-source Apache Giraph project.
+
 **Dataset**
 
 Timothy A. Davis and Yifan Hu. 2011. The university of Florida sparse matrix collection. ACM Trans. Math. Softw. 38, 1, Article 1 (November 2011), 25 pages. https://doi.org/10.1145/2049662.2049663
