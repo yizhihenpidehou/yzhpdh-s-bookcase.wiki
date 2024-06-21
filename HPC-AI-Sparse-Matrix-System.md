@@ -51,6 +51,16 @@ Background:
 
 6. Cheng, Jiefeng, et al. "VENUS: Vertex-centric streamlined graph computation on a single PC." 2015 IEEE 31st International Conference on Data Engineering. IEEE, 2015.
 
+单机
+Background:
+
+Recent studies show that disk-based graph computation on just a single PC can be as highly competitive as cluster-based computing systems on large-scale problems
+
+7. Malewicz, Grzegorz, et al. "Pregel: a system for large-scale graph processing." Proceedings of the 2010 ACM SIGMOD International Conference on Management of data. 2010. [PDF](https://15799.courses.cs.cmu.edu/fall2013/static/papers/p135-malewicz.pdf)
+
+**Background:** Many practical computing problems concern large graphs. Standard examples include the Web graph and various social networks. The scale of these graphs—in some cases billions of vertices, trillions of edges—poses challenges to their efficient processing
+
+
 
 **Dataset**
 
