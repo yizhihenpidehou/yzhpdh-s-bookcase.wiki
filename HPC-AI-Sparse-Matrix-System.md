@@ -21,12 +21,17 @@
 【分布式场景/】
 
 3. Nguyen, Donald, Andrew Lenharth, and Keshav Pingali. "A lightweight infrastructure for graph analytics." Proceedings of the twenty-fourth ACM symposium on operating systems principles. 2013. [PDF](https://dl.acm.org/doi/pdf/10.1145/2517349.2522739)
-【有些晦涩，先不细看】
+Background: Several domain-specific languages (DSLs) for parallel graph analytics have been proposed recently.
+
+Background:
+Galois system.单机多线程。
 
 4. Ching, Avery, et al. "One trillion edges: Graph processing at facebook-scale." Proceedings of the VLDB Endowment 8.12 (2015): 1804-1815.
 [PDF](https://www.vldb.org/pvldb/vol8/p1804-ching.pdf)
 
-背景：Analyzing large graphs provides valuable insights for social networking and web companies in content ranking and recommendations
+背景：
+- Analyzing large graphs provides valuable insights for social networking and web companies in content ranking and recommendations
+- Graph analysis is an emerging and important application area.
 
 挑战：scalability challenges/real-world applications often require much more complex graph processing workflows than previously evaluated. 
 
@@ -54,7 +59,7 @@ Background:
 单机
 Background:
 
-Recent studies show that disk-based graph computation on just a single PC can be as highly competitive as cluster-based computing systems on large-scale problems
+Recent studies show that disk-based graph computation on just a single PC can be as highly competitive as cluster-based computing systems on large-scale problems
 
 7. Malewicz, Grzegorz, et al. "Pregel: a system for large-scale graph processing." Proceedings of the 2010 ACM SIGMOD International Conference on Management of data. 2010. [PDF](https://15799.courses.cs.cmu.edu/fall2013/static/papers/p135-malewicz.pdf)
 
