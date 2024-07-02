@@ -105,8 +105,18 @@ Recent studies show that disk-based graph computation on just a single PC can be
 7. Malewicz, Grzegorz, et al. "Pregel: a system for large-scale graph processing." Proceedings of the 2010 ACM SIGMOD International Conference on Management of data. 2010. [PDF](https://15799.courses.cs.cmu.edu/fall2013/static/papers/p135-malewicz.pdf)
 
 分布式的
-**Background:** Many practical computing problems concern large graphs. Standard examples include the Web graph and various social networks. The scale of these graphs—in some cases billions of vertices, trillions of edges—poses challenges to their efficient processing
+**Background:** Many practical computing problems concern large graphs. Standard examples include the Web graph and various social networks. The scale of these graphs—in some cases billions of vertices, trillions of edges—poses challenges to their efficient processing
 
+
+8. P. Faldu, J. Diamond and B. Grot, "Domain-Specialized Cache Management for Graph Analytics," 2020 IEEE International Symposium on High Performance Computer Architecture (HPCA), San Diego, CA, USA, 2020, pp. 234-248, doi: 10.1109/HPCA47549.2020.00028. [PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9065556)
+
+A common property of graphs used in the domain of graph analytics is a power-law distribution of vertex connectivity, wherein a small number of vertices are responsible for a high fraction of all connections in the graph.
+
+In response, we propose GRASP, domain-specialized cache management at the last-level cache for graph analytics. GRASP augments existing cache policies to maximize reuse of hot vertices by protecting them against cache thrashing, while maintaining sufficient flexibility to capture the reuse of other vertices as needed. 【优化现有cache方案】
+
+GRASP keeps hardware cost negligible by leveraging lightweight software support to pinpoint hot vertices【轻量化】
+
+GRASP augments existing cache insertion and hit-promotion policies to provide preferential treatment to cache blocks containing hot vertices to shield them from thrashing. To cater to the irregular access patterns, GRASP policies are designed to be flexible to cache other blocks exhibiting reuse. Unlike pinning, GRASP maximizes cache efficiency based on observed access patterns.
 
 
 **Dataset**
