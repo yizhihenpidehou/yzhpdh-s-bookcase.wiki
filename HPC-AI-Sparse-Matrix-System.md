@@ -17,14 +17,13 @@
 ## System
 
 1. Kyrola, Aapo, Guy Blelloch, and Carlos Guestrin. "{GraphChi}:{Large-Scale} graph computation on just a {PC}." 10th USENIX symposium on operating systems design and implementation (OSDI 12). 2012. [PDF](https://www.usenix.org/system/files/conference/osdi12/osdi12-final-126.pdf)
-【单机/考虑从潜在的问题/替代方案的不足之处/Analysis of the I/O Costs/code行数或者较少的code实现复杂功能/Main execution flow/Applications（具体介绍实现了什么功能）】
-介绍了一个名为Pregel的系统,用于处理大规模图数据计算问题。
-Pregel采用了基于顶点的计算模型,程序以一系列迭代(称为超步)的形式执行,每个顶点在每个超步中执行相同的用户定义函数,可以接收上一超步的消息、发送消息给其他顶点,并修改自身状态和出边。这种同步的计算模型有助于程序的正确性推理。
-Pregel提供了一套C++ API,允许用户定义顶点值、边值和消息值的类型,并实现自定义的计算逻辑。API还提供了聚合器、组合器等机制来优化性能。（介绍模块的用途
-Pregel的实现针对大规模分布式环境进行了优化,包括分区、容错等机制,可以在成千上万台普通计算机集群上高效运行。
-（具体实现方式
-文章展示了几个在Pregel上实现的图算法,如PageRank、最短路径等,并给出了性能结果。（application
-Pregel的计算模型相比MapReduce等更适合图处理,能更好地表达图算法并获得更好的性能。(performance
+【单机/考虑从潜在的问题/替代方案的不足之处/Analysis of the I/O Costs/code行数或者较少的code实现复杂功能/Main execution flow/Applications（具体介绍实现了什么功能）】介绍了一个名为Pregel的系统,用于处理大规模图数据计算问题。
+> Pregel采用了基于顶点的计算模型,程序以一系列迭代(称为超步)的形式执行,每个顶点在每个超步中执行相同的用户定义函数,可以接收上一超步的消息、发送消息给其他顶点,并修改自身状态和出边。这种同步的计算模型有助于程序的正确性推理。
+> Pregel提供了一套C++ API,允许用户定义顶点值、边值和消息值的类型,并实现自定义的计算逻辑。API还提供了聚合器、组合器等机制来优化性能。（介绍模块的用途
+> Pregel的实现针对大规模分布式环境进行了优化,包括分区、容错等机制,可以在成千上万台普通计算机集群上高效运行。
+**具体实现方式**
+* 文章展示了几个在Pregel上实现的图算法,如PageRank、最短路径等,并给出了性能结果。（application
+* Pregel的计算模型相比MapReduce等更适合图处理,能更好地表达图算法并获得更好的性能。(performance
 
 
 2. Gonzalez, Joseph E., et al. "{PowerGraph}: distributed {Graph-Parallel} computation on natural graphs." 10th USENIX symposium on operating systems design and implementation (OSDI 12). 2012.[PDF](https://www.usenix.org/system/files/conference/osdi12/osdi12-final-167.pdf)
@@ -42,10 +41,7 @@ PowerGraph针对幂律分布图的特点进行了设计优化:
 3. Nguyen, Donald, Andrew Lenharth, and Keshav Pingali. "A lightweight infrastructure for graph analytics." Proceedings of the twenty-fourth ACM symposium on operating systems principles. 2013. [PDF](https://dl.acm.org/doi/pdf/10.1145/2517349.2522739)
 Background: Several domain-specific languages (DSLs) for parallel graph analytics have been proposed recently.
 
-Background:
-
-Galois system.单机多线程。
-
+Background:Galois system.单机多线程。
 
 4. Ching, Avery, et al. "One trillion edges: Graph processing at facebook-scale." Proceedings of the VLDB Endowment 8.12 (2015): 1804-1815.
 [PDF](https://www.vldb.org/pvldb/vol8/p1804-ching.pdf)
