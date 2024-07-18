@@ -111,8 +111,23 @@ GRASP augments existing cache insertion and hit-promotion policies to provide pr
 
 ### 9. Hu, Yuwei, et al. "Featgraph: A flexible and efficient backend for graph neural network systems." SC20: International Conference for High Performance Computing, Networking, Storage and Analysis. IEEE, 2020. [PDF](https://arxiv.org/pdf/2008.11359)
 
+
+### 10. Yan, Mingyu, et al. "Alleviating irregularity in graph analytics acceleration: A hardware/software co-design approach." Proceedings of the 52nd Annual IEEE/ACM International Symposium on Microarchitecture. 2019. [PDF](https://mingyuyan-ict.github.io/MingyuYan-ICT/files/GraphDynS-MICRO.pdf)
+
+### 11. Liu, Hang, and H. Howie Huang. "Graphene:{Fine-Grained}{IO} Management for Graph Computing." 15th USENIX Conference on File and Storage Technologies (FAST 17). 2017. [PDF](https://www.usenix.org/system/files/conference/fast17/fast17-liu.pdf)[code](https://github.com/iHeartGraph/Graphene)
+
+### 12. Pandey, Prashant, et al. "Terrace: A hierarchical graph container for skewed dynamic graphs." Proceedings of the 2021 international conference on management of data. 2021. [PDF](https://dl.acm.org/doi/pdf/10.1145/3448016.3457313)
  
 
+### 13. Basak, Abanti, et al. "Analysis and optimization of the memory hierarchy for graph processing workloads." 2019 IEEE International Symposium on High Performance Computer Architecture (HPCA). IEEE, 2019. [PPT](https://abasak24.github.io/slides/hpca2019_droplet.pdf)
+ 
+
+### 14. Malicevic, Jasmina, Baptiste Lepers, and Willy Zwaenepoel. "Everything you always wanted to know about multicore graph processing but were afraid to ask." 2017 USENIX Annual Technical Conference (USENIX ATC 17). 2017. [PDF](https://www.usenix.org/system/files/conference/atc17/atc17-malicevic.pdf)
+
+### 15. Vora, Keval. "{LUMOS}:{Dependency-Driven} disk-based graph processing." 2019 USENIX Annual Technical Conference (USENIX ATC 19). 2019.
+[PDF](https://www.usenix.org/system/files/atc19-vora.pdf)
+
+### 16. Zhou, Yangjie, et al. "Ugrapher: High-performance graph operator computation via unified abstraction for graph neural networks." Proceedings of the 28th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2. 2023. [PDF](https://www.cs.sjtu.edu.cn/~leng-jw/resources/Files/zhou2023asplos-ugrapher.pdf)
 
 ## Dataset
 
