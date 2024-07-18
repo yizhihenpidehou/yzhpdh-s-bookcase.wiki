@@ -109,6 +109,11 @@ GRASP keeps hardware cost negligible by leveraging lightweight software support 
 GRASP augments existing cache insertion and hit-promotion policies to provide preferential treatment to cache blocks containing hot vertices to shield them from thrashing. To cater to the irregular access patterns, GRASP policies are designed to be flexible to cache other blocks exhibiting reuse. Unlike pinning, GRASP maximizes cache efficiency based on observed access patterns.
 
 
+### 9. Hu, Yuwei, et al. "Featgraph: A flexible and efficient backend for graph neural network systems." SC20: International Conference for High Performance Computing, Networking, Storage and Analysis. IEEE, 2020. [PDF](https://arxiv.org/pdf/2008.11359)
+
+ 
+
+
 ## Dataset
 
 Timothy A. Davis and Yifan Hu. 2011. The university of Florida sparse matrix collection. ACM Trans. Math. Softw. 38, 1, Article 1 (November 2011), 25 pages. https://doi.org/10.1145/2049662.2049663
